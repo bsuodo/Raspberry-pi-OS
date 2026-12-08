@@ -23,4 +23,4 @@ Deze Project valt onder MIT licensie
 Hier onder staan de benodigde gegevens:
     -studentennr: 97137087
     -studentnaam: A. Boutakmanti
-    -tijdsduur: 24 november 2026 t/m 1 december 2026
+    -tijdsduur: begon 24 november 2026
