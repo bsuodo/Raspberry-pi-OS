@@ -36,10 +36,11 @@ AI is gebruikt, bij het helpen en raspberry pi klaar te zetten.
 
 Trello is niet gebruikt, want ik kan nog niet beginnen, en ik gebruik liever TODO.txt
 
-Mijn werk process is als volgt:
-  1. Bij elke sprint begin ik met een plan dat staat ook op trello.
-  2. Daarna begin ik meteen met programmeren, ontwerp is meestal niet nodig.
-  3. Vervolgens test ik hem zelf. Pas als ik echt de basis heb, laat ik andere mijn spel testen.
+Mijn werk proces is zoals als altijd:
+    1. kijken wat er gedaan moet worden.
+    2. bezig gaan met die opdracht.
+    3. zelf testen, De projecten zijn altijd klein.
+    4. (pas bij grote project) andere mensen vragen of dit goed is.
 
 Hier onder staan mijn gegevens:
   -tijdsduur: 24 november 2026 t/m 8 december 2026.
