@@ -1,4 +1,4 @@
-# DE os
+# AminOS
 
 Onderzoeken waarom het zo langzaam doet bij mijn OS, en als dat ook traag doet zal ik
 een snellere aanvragen als dat mogelijk is, lukt dat niet dan zal ik deze project stopzetten.
@@ -14,6 +14,8 @@ Mijn werk proces is zoals als altijd:
     4. (pas bij grote project) andere mensen vragen of dit goed is.
 
 Deze Project valt onder MIT licensie
+
+Wil je meer weten, kijk dan README.md
 
 Hier onder staan de benodigde gegevens:
     -studentennr: 97137087
